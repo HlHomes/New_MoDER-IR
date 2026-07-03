@@ -1,0 +1,2 @@
+Degradation type mode: all
+Loading degradation folders: ['haze', 'haze_rain', 'haze_snow', 'low', 'low_haze', 'low_haze_rain', 'low_haze_snow', 'low_rain', 'low_snow', 'rain', 'snow']
